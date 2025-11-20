@@ -1,2 +1,6 @@
 this is my lab file
+<<<<<<< HEAD
  this is conflicting line from master branch
+=======
+this line is added to the feature branch
+>>>>>>> feature-branch
